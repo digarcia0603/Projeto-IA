@@ -1,0 +1,66 @@
+{
+  "simulation_name": "TaxiGreen Gualtar",
+  "geography": "Gualtar, Braga, Portugal",
+  "vehicles": [
+    {
+      "id": 1,
+      "start_node_id": 0,
+      "current_range": 100,
+      "type": {
+        "name": "Tesla Model 3",
+        "energy_type": "ELECTRIC",
+        "max_range": 400,
+        "max_capacity": 3,
+        "cost_per_km": 0.10,
+        "charging_speed": 5
+      }
+    },
+    {
+      "id": 2,
+      "start_node_id": 5,
+      "current_range": 600,
+      "type": {
+        "name": "Mercedes Diesel",
+        "energy_type": "COMBUSTION",
+        "max_range": 800,
+        "max_capacity": 1,
+        "cost_per_km": 0.35,
+        "charging_speed": 200
+      }
+    },
+    {
+      "id": 3,
+      "start_node_id": 15,
+      "current_range": 50,
+      "type": {
+        "name": "Ferrari F40",
+        "energy_type": "COMBUSTION",
+        "max_range": 800,
+        "max_capacity": 4,
+        "cost_per_km": 0.35,
+        "charging_speed": 200
+      }
+    },
+    {
+      "id": 4,
+      "start_node_id": 20,
+      "current_range": 300,
+      "type": {
+        "name": "Tesla Model 2",
+        "energy_type": "ELECTRIC",
+        "max_range": 400,
+        "max_capacity": 4,
+        "cost_per_km": 0.10,
+        "charging_speed": 5
+      }
+    }
+  ],
+  "stations": [
+    {"id": 101, "node_id": 2, "type": "CHARGING_STATION"},
+    {"id": 102, "node_id": 10, "type": "GAS_STATION"},
+    {"id": 104, "node_id": 50, "type": "GAS_STATION"},
+    {"id": 103, "node_id": 100, "type": "CHARGING_STATION"}
+  ],
+  "requests": [
+  ]
+}
